@@ -1,6 +1,18 @@
 [
   {
     "channel": "SUN_TV",
+    "showName": "Aada Readiya",
+    "contentId": "284915",
+    "season": 1,
+    "episode": 1,
+    "episodeTitle": "E1 - Nov 29, 2026",
+    "episodePoster": "https://sund-images.sunnxt.com/285018/1920x1080_AadaReadiyaNov292026_285018_648fa75c-a1dc-4715-8a42-46c2957be7fb.jpg",
+    "description": "It's time for glitz, glamour and electrifying dance moves! Your favourite Sun TV divas come together to showcase their dancing skills and battle it out for the ultimate Dance Queen title!",
+    "releaseDate": "2026-11-29T14:00:00.000Z",
+    "url": "https://www.sunnxt.com/suntv-tamil-serial-aada-readiya/detail/284915"
+  },
+  {
+    "channel": "SUN_TV",
     "showName": "Ethir Neechal Thodargirathu",
     "contentId": "209584",
     "season": 1,
@@ -46,6 +58,18 @@
     "description": "Born into a humble & rustic background troubled by familial & financial concerns, Anandhi takes it upon herself to leave home & fearlessly pursue a better life for her family. Watch her bravely face the odds of life with unwavering spirit. Be the first to watch your favourite serial, Singapenne – early access only on Sun NXT.",
     "releaseDate": "2026-11-29T21:30:00.000Z",
     "url": "https://www.sunnxt.com/suntv-tamil-serial-singappenne/detail/175178"
+  },
+  {
+    "channel": "SUN_TV",
+    "showName": "Sun Music Baby Show",
+    "contentId": "280537",
+    "season": 1,
+    "episode": 8,
+    "episodeTitle": "E8 - Nov 29, 2026",
+    "episodePoster": "https://sund-images.sunnxt.com/284363/1920x1080_SunMusicBabyShowNov292026_284363_e75a20b4-4b01-45de-9a35-cc738513d2f9.jpg",
+    "description": "A kids' chat show where a little chatterbox charms you with sweet conversations, playful mischief and adorable innocence.",
+    "releaseDate": "2026-11-29T17:00:00.000Z",
+    "url": "https://www.sunnxt.com/suntv-tamil-serial-sun-music-baby-show/detail/280537"
   },
   {
     "channel": "SUN_TV",
