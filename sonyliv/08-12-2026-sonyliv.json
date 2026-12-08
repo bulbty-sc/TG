@@ -1,6 +1,22 @@
 [
   {
     "channel": "Sony Vizha",
+    "showName": "Notebook 90s - Kadhal Flashback",
+    "showId": "1790007913",
+    "contentId": "1090558489",
+    "season": 1,
+    "episode": 12,
+    "episodeTitle": "The Toughest Choice",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030789/1796731164631115_NOTEBOOK_90S_KADHAL_FLASHBACK_TAMIL_SO1_EP_12_landscape_thumbnail.jpeg",
+    "description": "As Gautham fights for SPL, Gayathri struggles between her love for him and her loyalty to Arun.",
+    "releaseDate": "2026-12-08T14:00:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 1161,
+    "url": "https://www.sonyliv.com/shows/notebook-90s-kadhal-flashback-1790007913",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090558489"
+  },
+  {
+    "channel": "Sony Vizha",
     "showName": "Veera Mahabaratham - Athyayam Ondru",
     "showId": "1790007912",
     "contentId": "1090558487",
