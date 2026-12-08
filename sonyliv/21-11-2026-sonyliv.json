@@ -1,0 +1,34 @@
+[
+  {
+    "channel": "Sony Vizha",
+    "showName": "CID Tamil",
+    "showId": "1790007918",
+    "contentId": "1090555452",
+    "season": 1,
+    "episode": 8,
+    "episodeTitle": "Past Crime",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029583/1795256169067989_CID_TAMIL_DUB_S01_EP_08_landscape_thumbnail.jpg",
+    "description": "A dancer gets electrocuted on stage despite no visible wires. ACP Pradyuman, Daya and Avni investigate, uncovering a link to a past crime.",
+    "releaseDate": "2026-11-21T16:00:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 2632,
+    "url": "https://www.sonyliv.com/shows/cid-tamil-1790007918",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090555452"
+  },
+  {
+    "channel": "Sony Vizha",
+    "showName": "Tamil Idol",
+    "showId": "1790007917",
+    "contentId": "1090555442",
+    "season": 1,
+    "episode": 9,
+    "episodeTitle": "Endrendrum Deva",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029584/1795256177740626_TAMIL_IDOL_S01_EP_09_landscape_thumbnail.jpg",
+    "description": "Endrendrum Deva is a heartfelt tribute to legendary composer Deva, featuring nostalgic performances of his iconic hits. With special guest Srikanth Deva sharing cherished memories, the episode celebrates the timeless music and enduring legacy of a true musical legend.",
+    "releaseDate": "2026-11-21T14:30:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 4102,
+    "url": "https://www.sonyliv.com/shows/tamil-idol-1790007917",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090555442"
+  }
+]

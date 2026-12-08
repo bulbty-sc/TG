@@ -1,0 +1,34 @@
+[
+  {
+    "channel": "Sony Vizha",
+    "showName": "CID Tamil",
+    "showId": "1790007918",
+    "contentId": "1090554631",
+    "season": 1,
+    "episode": 7,
+    "episodeTitle": "Twelfth Victim",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029168/1794744128832823_CID_TAMIL_DUB_S01_EP_07_landscape_thumbnail.jpg",
+    "description": "Years after a man is accused of killing his wife, someone else confesses to the crime, prompting the CID to revisit the crime scene.",
+    "releaseDate": "2026-11-15T16:00:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 2805,
+    "url": "https://www.sonyliv.com/shows/cid-tamil-1790007918",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090554631"
+  },
+  {
+    "channel": "Sony Vizha",
+    "showName": "Tamil Idol",
+    "showId": "1790007917",
+    "contentId": "1090554285",
+    "season": 1,
+    "episode": 8,
+    "episodeTitle": "Pyaar Prema Kaadhal - Part 2",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029120/1794726467772237_TAMIL_IDOL_S01_EP_08_landscape_thumbnail.jpg",
+    "description": "The Pyaar Prema Kaadhal round continues with soulful performances, GV Prakash's insights, a surprise for Aakash and Lavanya's standout act.",
+    "releaseDate": "2026-11-15T14:30:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 4746,
+    "url": "https://www.sonyliv.com/shows/tamil-idol-1790007917",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090554285"
+  }
+]

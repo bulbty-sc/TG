@@ -1,0 +1,50 @@
+[
+  {
+    "channel": "Sony Vizha",
+    "showName": "Celebrity Master Chef - Tamil",
+    "showId": "1790007909",
+    "contentId": "1090555875",
+    "season": 1,
+    "episode": 27,
+    "episodeTitle": "Mini Challenge – Ullundhu Dal Snack Challenge",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029798/179545759192421_CELEBRITY_MASTERCHEF_TAMIL_S01_EP_27_landscape_thumbnail.jpg",
+    "description": "Using ullundhu dal as the key ingredient, contestants create gourmet snacks that showcase creativity, innovation and skill.",
+    "releaseDate": "2026-11-24T14:30:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 3734,
+    "url": "https://www.sonyliv.com/shows/celebrity-master-chef-tamil-1790007909/",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090555875"
+  },
+  {
+    "channel": "Sony Vizha",
+    "showName": "Notebook 90s - Kadhal Flashback",
+    "showId": "1790007913",
+    "contentId": "1090555880",
+    "season": 1,
+    "episode": 2,
+    "episodeTitle": "The Flipbook Connection",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029821/1795514023443795_NOTEBOOK_90S_KADHAL_FLASHBACK_TAMIL_SO1_EP_02_landscape_thumbnail.jpg",
+    "description": "As Gautham finds refuge at his grandfather’s home, a playful exchange of sketches brings him closer to Gayathri, sparking an unexpected connection.",
+    "releaseDate": "2026-11-24T14:00:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 1302,
+    "url": "https://www.sonyliv.com/shows/notebook-90s-kadhal-flashback-1790007913",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090555880"
+  },
+  {
+    "channel": "Sony Vizha",
+    "showName": "Veera Mahabaratham - Athyayam Ondru",
+    "showId": "1790007912",
+    "contentId": "1090555877",
+    "season": 1,
+    "episode": 100,
+    "episodeTitle": "Bhishma Challenges Jarasandh",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000024126/1789716991234651_Hastinapur-Ke-Veer-Ep-94_landscape.jpg",
+    "description": "Bhishma confronts Jarasandh and dares him to rescue Dhritarashtra, promising to surrender Hastinapur if Jarasandh defeats him.",
+    "releaseDate": "2026-11-24T13:30:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 1342,
+    "url": "https://www.sonyliv.com/shows/veera-mahabaratham-athyayam-ondru-1790007912",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090555877"
+  }
+]

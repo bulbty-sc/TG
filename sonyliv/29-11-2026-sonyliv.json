@@ -1,0 +1,34 @@
+[
+  {
+    "channel": "Sony Vizha",
+    "showName": "CID Tamil",
+    "showId": "1790007918",
+    "contentId": "1090557257",
+    "season": 1,
+    "episode": 11,
+    "episodeTitle": "Killer Route",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/show_set_cid_ep15_landcape_thumb.jpg",
+    "description": "A series of bus conductors are murdered on the same route every Sunday. The CID team goes undercover to catch the killer.",
+    "releaseDate": "2026-11-29T16:00:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 2937,
+    "url": "https://www.sonyliv.com/shows/cid-tamil-1790007918",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090557257"
+  },
+  {
+    "channel": "Sony Vizha",
+    "showName": "Tamil Idol",
+    "showId": "1790007917",
+    "contentId": "1090556628",
+    "season": 1,
+    "episode": 12,
+    "episodeTitle": "ARR Special - Part 2",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030295/179595084475832_TAMIL_IDOL_S01_EP_12_landscape_thumb.jpg",
+    "description": "A.R. Rahman visits the Tamil Idol stage as contestants perform his iconic songs. From heartfelt praise and valuable guidance to surprise moments and a special performance, the episode ends with an emotional elimination.",
+    "releaseDate": "2026-11-29T14:30:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 4219,
+    "url": "https://www.sonyliv.com/shows/tamil-idol-1790007917",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090556628"
+  }
+]

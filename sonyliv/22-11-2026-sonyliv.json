@@ -1,0 +1,34 @@
+[
+  {
+    "channel": "Sony Vizha",
+    "showName": "CID Tamil",
+    "showId": "1790007918",
+    "contentId": "1090555453",
+    "season": 1,
+    "episode": 9,
+    "episodeTitle": "Ready To Eat",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029614/1795282082573811_CID_TAMIL_DUB_S01_EP_09_Landscape_thumb.jpg",
+    "description": "When Abhijeet and Daya receive a package containing human remains, the CID races to trace the sender and uncover whether the victims are still alive.",
+    "releaseDate": "2026-11-22T16:00:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 2788,
+    "url": "https://www.sonyliv.com/shows/cid-tamil-1790007918",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090555453"
+  },
+  {
+    "channel": "Sony Vizha",
+    "showName": "Tamil Idol",
+    "showId": "1790007917",
+    "contentId": "1090555443",
+    "season": 1,
+    "episode": 10,
+    "episodeTitle": "Endrendrum Deva - Part 2",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029667/1795347212343781_TAMIL_IDOL_S01_EP_10_tv_Bg.jpg",
+    "description": "Contestants celebrate legendary composer Deva’s timeless legacy through vibrant performances, nostalgic tributes and cherished memories.",
+    "releaseDate": "2026-11-22T14:30:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 4484,
+    "url": "https://www.sonyliv.com/shows/tamil-idol-1790007917",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090555443"
+  }
+]

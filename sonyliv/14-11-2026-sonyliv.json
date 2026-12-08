@@ -1,0 +1,34 @@
+[
+  {
+    "channel": "Sony Vizha",
+    "showName": "CID Tamil",
+    "showId": "1790007918",
+    "contentId": "1090553087",
+    "season": 1,
+    "episode": 6,
+    "episodeTitle": "Grehani",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029026/1794036050513658_CID_TAMIL_DUB_S01_EP_06_landscape_thumbnail.jpg",
+    "description": "A software developer is found dead under mysterious circumstances. Can the CID uncover the truth behind a case with no obvious clues?",
+    "releaseDate": "2026-11-14T16:00:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 2664,
+    "url": "https://www.sonyliv.com/shows/cid-tamil-1790007918",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090553087"
+  },
+  {
+    "channel": "Sony Vizha",
+    "showName": "Tamil Idol",
+    "showId": "1790007917",
+    "contentId": "1090554145",
+    "season": 1,
+    "episode": 7,
+    "episodeTitle": "Pyaar Prema Kaadhal – A Celebration Of Love",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029019/1794649231828621_TAMIL_IDOL_S01_EP_07_landscape_thumbnail.jpg",
+    "description": "The Pyaar Prema Kaadhal round celebrates love through memorable performances, while GV Prakash shares stories from his musical journey. A surprise appearance and standout acts add to the excitement.",
+    "releaseDate": "2026-11-14T14:30:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 4581,
+    "url": "https://www.sonyliv.com/shows/tamil-idol-1790007917",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090554145"
+  }
+]

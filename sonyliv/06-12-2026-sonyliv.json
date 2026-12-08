@@ -1,0 +1,34 @@
+[
+  {
+    "channel": "Sony Vizha",
+    "showName": "CID Tamil",
+    "showId": "1790007918",
+    "contentId": "1090558200",
+    "season": 1,
+    "episode": 13,
+    "episodeTitle": "Goat Monster",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030691/1796542116336174_CID_TAMIL_DUB_S01_EP_13_landscape_thumb.jpg",
+    "description": "A group of influencers filming in an abandoned house stumble upon bloodstains and unsettling occurrences. The CID team investigates, uncovering clues to determine whether vengeful spirits are behind the mysterious events.",
+    "releaseDate": "2026-12-06T16:00:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 2740,
+    "url": "https://www.sonyliv.com/shows/cid-tamil-1790007918",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090558200"
+  },
+  {
+    "channel": "Sony Vizha",
+    "showName": "Tamil Idol",
+    "showId": "1790007917",
+    "contentId": "1090558196",
+    "season": 1,
+    "episode": 14,
+    "episodeTitle": "The Magic Of Tamil Cinema's Classics",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030690/1796535754012483_TAMIL_IDOL_EPI_14_landscape_thumb.jpg",
+    "description": "Tamil Idol celebrates the timeless classics of Tamil cinema in a special concert-style round. Joined by Chutti Aravind and Veeramani, contestants bring iconic melodies to life with unforgettable performances.",
+    "releaseDate": "2026-12-06T14:30:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 4419,
+    "url": "https://www.sonyliv.com/shows/tamil-idol-1790007917",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090558196"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "channel": "Sony Vizha",
+    "showName": "CID Tamil",
+    "showId": "1790007918",
+    "contentId": "1090558184",
+    "season": 1,
+    "episode": 12,
+    "episodeTitle": "The Last Fight",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/show_set_cid_ep16_09022025_land_thumb.jpg",
+    "description": "A famous underground fighter dies mysteriously in the ring. His girlfriend suspects foul play and calls the CID to investigate.",
+    "releaseDate": "2026-12-05T16:00:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 2690,
+    "url": "https://www.sonyliv.com/shows/cid-tamil-1790007918",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090558184"
+  },
+  {
+    "channel": "Sony Vizha",
+    "showName": "Tamil Idol",
+    "showId": "1790007917",
+    "contentId": "1090558188",
+    "season": 1,
+    "episode": 13,
+    "episodeTitle": "Classic Songs Of Tamil Cinema",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030661/1796461950746217_TAMIL_IDOL_EPI_13_SNOWYCA_landscape_thumb.jpg",
+    "description": "Tamil Idol’s special classics round celebrated the timeless legacy of Tamil cinema through a grand concert-style experience, featuring specially arranged evergreen songs, immersive live music, nostalgic stories, and memorable performances that beautifully honoured these iconic melodies.",
+    "releaseDate": "2026-12-05T14:30:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 4261,
+    "url": "https://www.sonyliv.com/shows/tamil-idol-1790007917",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090558188"
+  }
+]

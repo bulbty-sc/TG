@@ -1,0 +1,34 @@
+[
+  {
+    "channel": "Sony Vizha",
+    "showName": "CID Tamil",
+    "showId": "1790007918",
+    "contentId": "1090557102",
+    "season": 1,
+    "episode": 10,
+    "episodeTitle": "Charcoal",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/show_set_cid_ep13_01032025_land_thumb.jpg",
+    "description": "When thieves break into a mansion, they discover 12 bodies inside. As CID investigates the case, clues point to a possible link between the mysterious deaths and the items taken from the scene.",
+    "releaseDate": "2026-11-28T16:00:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 2771,
+    "url": "https://www.sonyliv.com/shows/cid-tamil-1790007918",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090557102"
+  },
+  {
+    "channel": "Sony Vizha",
+    "showName": "Tamil Idol",
+    "showId": "1790007917",
+    "contentId": "1090556627",
+    "season": 1,
+    "episode": 11,
+    "episodeTitle": "ARR Special",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030233/1795857705992587_TAMIL_IDOL_S01_EP_11_landscape_thumbnail.jpg",
+    "description": "A.R. Rahman makes a memorable visit to Tamil Idol, inspiring contestants with his praise and musical insights. From special performances and Golden Blasts to heartfelt interactions and an emotional elimination, the episode delivers unforgettable moments and musical magic.",
+    "releaseDate": "2026-11-28T14:30:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 4366,
+    "url": "https://www.sonyliv.com/shows/tamil-idol-1790007917",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090556627"
+  }
+]
