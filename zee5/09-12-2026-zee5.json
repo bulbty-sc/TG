@@ -1,6 +1,18 @@
 [
   {
     "channel": "ZEE_TAMIL",
+    "showName": "Idhayam",
+    "contentId": "0-6-4z5419404",
+    "season": 1,
+    "episode": 1176,
+    "episodeTitle": "The Goons Stop Thilagavathi",
+    "episodePoster": "https://akamaividz2.zee5.com/image/upload/resources/0-1-6z51120470/list/00000018343781212aadd4af98bbcffbe154361f6.jpg",
+    "description": "Thilagavathi tries to find out who the person held captive in the warehouse but the goons stop her.",
+    "releaseDate": "2026-12-09T00:00:00",
+    "url": "https://www.zee5.com/tv-shows/details/idhayam/0-6-4z5419404"
+  },
+  {
+    "channel": "ZEE_TAMIL",
     "showName": "Varisu",
     "contentId": "0-6-4z5778545",
     "season": 1,
