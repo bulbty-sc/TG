@@ -1,6 +1,22 @@
 [
   {
     "channel": "Sony Vizha",
+    "showName": "Celebrity Master Chef - Tamil",
+    "showId": "1790007909",
+    "contentId": "1090558598",
+    "season": 1,
+    "episode": 38,
+    "episodeTitle": "Accordion Potato Pair Challenge",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030825/17967976649304_CELEBRITY_MASTERCHEF_TAMIL_S01_EP_38_landscape_thumbnail.jpeg",
+    "description": "Top 7 contestants pair up with wildcard entrants in an Accordion Potato challenge, testing teamwork, precision, consistency and technique.",
+    "releaseDate": "2026-12-09T14:30:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 4053,
+    "url": "https://www.sonyliv.com/shows/celebrity-master-chef-tamil-1790007909/",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090558598"
+  },
+  {
+    "channel": "Sony Vizha",
     "showName": "Notebook 90s - Kadhal Flashback",
     "showId": "1790007913",
     "contentId": "1090558602",
