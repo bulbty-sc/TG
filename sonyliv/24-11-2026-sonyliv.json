@@ -10,7 +10,7 @@
     "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029798/179545759192421_CELEBRITY_MASTERCHEF_TAMIL_S01_EP_27_landscape_thumbnail.jpg",
     "description": "Using ullundhu dal as the key ingredient, contestants create gourmet snacks that showcase creativity, innovation and skill.",
     "releaseDate": "2026-11-24T14:30:00Z",
-    "dateSource": "detail.metadata.originalAirDate",
+    "dateSource": "bundle.metadata.originalAirDate",
     "duration": 3734,
     "url": "https://www.sonyliv.com/shows/celebrity-master-chef-tamil-1790007909/",
     "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090555875"
