@@ -1,6 +1,22 @@
 [
   {
     "channel": "Sony Vizha",
+    "showName": "Celebrity Master Chef - Tamil",
+    "showId": "1790007909",
+    "contentId": "1090558859",
+    "season": 1,
+    "episode": 39,
+    "episodeTitle": "Potato Gourmet Challenge",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030896/1796896444495528_CELEBRITY_MASTERCHEF_TAMIL_S01_EP_39_landscape_thumb.jpg",
+    "description": "As wildcard Janani transforms potato into a gourmet masterpiece, she wins the Golden Pass and secures her place in the Top 8!",
+    "releaseDate": "2026-12-10T14:30:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 3822,
+    "url": "https://www.sonyliv.com/shows/celebrity-master-chef-tamil-1790007909/",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090558859"
+  },
+  {
+    "channel": "Sony Vizha",
     "showName": "Notebook 90s - Kadhal Flashback",
     "showId": "1790007913",
     "contentId": "1090558830",
