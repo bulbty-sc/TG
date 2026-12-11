@@ -1,6 +1,22 @@
 [
   {
     "channel": "Sony Vizha",
+    "showName": "Celebrity Master Chef - Tamil",
+    "showId": "1790007909",
+    "contentId": "1090559001",
+    "season": 1,
+    "episode": 40,
+    "episodeTitle": "Fruits & Cheese Gourmet Savory Challenge",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030949/1796966233700373_CELEBRITY_MASTERCHEF_TAMIL_S01_EP_40_landscape_thumb.jpg",
+    "description": "Contestants must create a gourmet savory dish that cleverly combines the freshness of fruits with the richness of cheese, delivering exceptional flavor and presentation.",
+    "releaseDate": "2026-12-11T14:30:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 4015,
+    "url": "https://www.sonyliv.com/shows/celebrity-master-chef-tamil-1790007909/",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090559001"
+  },
+  {
+    "channel": "Sony Vizha",
     "showName": "Notebook 90s - Kadhal Flashback",
     "showId": "1790007913",
     "contentId": "1090559003",
