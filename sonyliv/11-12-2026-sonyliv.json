@@ -1,6 +1,22 @@
 [
   {
     "channel": "Sony Vizha",
+    "showName": "Notebook 90s - Kadhal Flashback",
+    "showId": "1790007913",
+    "contentId": "1090559003",
+    "season": 1,
+    "episode": 15,
+    "episodeTitle": "A Letter Before Goodbye",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030984/1796990488394891_NOTEBOOK_90S_KADHAL_FLASHBACK_TAMIL_SO1_EP_15_landscape.jpg",
+    "description": "Gayathri struggles with her misunderstanding of Gautham, but a cassette recording and a heartfelt letter bring her closer to the truth before she leaves town.",
+    "releaseDate": "2026-12-11T14:00:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 1157,
+    "url": "https://www.sonyliv.com/shows/notebook-90s-kadhal-flashback-1790007913",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090559003"
+  },
+  {
+    "channel": "Sony Vizha",
     "showName": "Veera Mahabaratham - Athyayam Ondru",
     "showId": "1790007912",
     "contentId": "1090559005",
