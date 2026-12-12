@@ -1,6 +1,22 @@
 [
   {
     "channel": "Sony Vizha",
+    "showName": "CID Tamil",
+    "showId": "1790007918",
+    "contentId": "1090559142",
+    "season": 1,
+    "episode": 14,
+    "episodeTitle": "The Cursed Crown",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/show_set_cid_ep20_20022024_landscape.jpg",
+    "description": "A woman's death after a chandelier falls on her appears to be a tragic accident, but CID suspects foul play. With a supposedly cursed crown as their only clue, can the team uncover the truth behind the mysterious death?",
+    "releaseDate": "2026-12-12T16:00:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 2740,
+    "url": "https://www.sonyliv.com/shows/cid-tamil-1790007918",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090559142"
+  },
+  {
+    "channel": "Sony Vizha",
     "showName": "Tamil Idol",
     "showId": "1790007917",
     "contentId": "1090559141",
