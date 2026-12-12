@@ -13,6 +13,18 @@
   },
   {
     "channel": "ZEE_TAMIL",
+    "showName": "Enna Solla Pogirai",
+    "contentId": "0-6-4z51080149",
+    "season": 1,
+    "episode": 133,
+    "episodeTitle": "Bhanumathi Criticises Ahalya",
+    "episodePoster": "https://akamaividz2.zee5.com/image/upload/resources/0-1-6z51120468/list/0000000887d9cadae2f4b40f7a87d5f286601b664.jpg",
+    "description": "Bhanumathi criticises Bhujji's army uniform, stitched by Ahalya,",
+    "releaseDate": "2026-12-12T00:00:00",
+    "url": "https://www.zee5.com/tv-shows/details/enna-solla-pogirai/0-6-4z51080149"
+  },
+  {
+    "channel": "ZEE_TAMIL",
     "showName": "Idhayam",
     "contentId": "0-6-4z5419404",
     "season": 1,
@@ -58,5 +70,29 @@
     "description": "Janakambal gets emotional as she talks about her bond with Tamil.",
     "releaseDate": "2026-12-12T00:00:00",
     "url": "https://www.zee5.com/tv-shows/details/varisu/0-6-4z5778545"
+  },
+  {
+    "channel": "ZEE_TAMIL",
+    "showName": "Vasudha",
+    "contentId": "0-6-4z51080141",
+    "season": 1,
+    "episode": 133,
+    "episodeTitle": "Karishma Damages Vasudha's Sari",
+    "episodePoster": "https://akamaividz2.zee5.com/image/upload/resources/0-1-6z51120546/list/000000026d182fffb8f3f4b6aa3e36d691c113abb.jpg",
+    "description": "Karishma damages a saree that Chandrika gave to Vasudha to wear at the mehendi ceremony.",
+    "releaseDate": "2026-12-12T00:00:00",
+    "url": "https://www.zee5.com/tv-shows/details/vasudha/0-6-4z51080141"
+  },
+  {
+    "channel": "ZEE_TAMIL",
+    "showName": "Vasudha",
+    "contentId": "0-6-4z51080141",
+    "season": 1,
+    "episode": 134,
+    "episodeTitle": "Vasudha's Plight Delights Sarika",
+    "episodePoster": "https://akamaividz2.zee5.com/image/upload/resources/0-1-6z51120547/list/000000179caed2aaa68f947fb9b4110c3d66b8a28.jpg",
+    "description": "Sarika is happy to see Vasudha struggling to remove the stain from her saree.",
+    "releaseDate": "2026-12-12T00:00:00",
+    "url": "https://www.zee5.com/tv-shows/details/vasudha/0-6-4z51080141"
   }
 ]
