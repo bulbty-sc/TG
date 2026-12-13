@@ -1,6 +1,22 @@
 [
   {
     "channel": "Sony Vizha",
+    "showName": "CID Tamil",
+    "showId": "1790007918",
+    "contentId": "1090559215",
+    "season": 1,
+    "episode": 15,
+    "episodeTitle": "Death Of A Therapist",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/show_set_cid_ep22_26022025_landscape.jpg",
+    "description": "A therapist is found murdered inside her clinic, leaving behind a chilling mystery. As CID investigates the suspicious death, the team must piece together the clues to uncover the killer and the motive behind the crime.",
+    "releaseDate": "2026-12-13T16:00:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 2918,
+    "url": "https://www.sonyliv.com/shows/cid-tamil-1790007918",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090559215"
+  },
+  {
+    "channel": "Sony Vizha",
     "showName": "Tamil Idol",
     "showId": "1790007917",
     "contentId": "1090559212",
