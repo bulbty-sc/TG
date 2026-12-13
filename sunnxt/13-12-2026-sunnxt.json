@@ -1,6 +1,18 @@
 [
   {
     "channel": "SUN_TV",
+    "showName": "Aada Readiya",
+    "contentId": "284915",
+    "season": 1,
+    "episode": 3,
+    "episodeTitle": "E3 - Dec 13, 2026",
+    "episodePoster": "https://sund-images.sunnxt.com/285995/1920x1080_AadaReadiyaDec132026_285995_062f1d36-f484-4367-a7f8-fb94bd7eaf64.jpg",
+    "description": "It's time for glitz, glamour and electrifying dance moves! Your favourite Sun TV divas come together to showcase their dancing skills and battle it out for the ultimate Dance Queen title!",
+    "releaseDate": "2026-12-13T14:00:00.000Z",
+    "url": "https://www.sunnxt.com/suntv-tamil-serial-aada-readiya/detail/284915"
+  },
+  {
+    "channel": "SUN_TV",
     "showName": "Ethir Neechal Thodargirathu",
     "contentId": "209584",
     "season": 1,
