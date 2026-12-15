@@ -13,6 +13,30 @@
   },
   {
     "channel": "ZEE_TAMIL",
+    "showName": "Enna Solla Pogirai",
+    "contentId": "0-6-4z51080149",
+    "season": 1,
+    "episode": 136,
+    "episodeTitle": "Avanthika Escapes From Bullet Pandi",
+    "episodePoster": "https://akamaividz2.zee5.com/image/upload/resources/0-1-6z51122792/list/000000195b14996b45a0c4e9f9015d38ec32c4d0d.jpg",
+    "description": "Avanthika returns home after escaping from Bullet Pandi and recounts the incident to Gautham,",
+    "releaseDate": "2026-12-15T00:00:00",
+    "url": "https://www.zee5.com/tv-shows/details/enna-solla-pogirai/0-6-4z51080149"
+  },
+  {
+    "channel": "ZEE_TAMIL",
+    "showName": "Enna Solla Pogirai",
+    "contentId": "0-6-4z51080149",
+    "season": 1,
+    "episode": 137,
+    "episodeTitle": "Ahalya Reveals the Truth to Gautham",
+    "episodePoster": "https://akamaividz2.zee5.com/image/upload/resources/0-1-6z51122791/list/0000001107452c02e95104e49914bc9da5084efb9.jpg",
+    "description": "Ahalya reveals the truth about the box to Gautham but he suspects that she is hiding the truth.",
+    "releaseDate": "2026-12-15T00:00:00",
+    "url": "https://www.zee5.com/tv-shows/details/enna-solla-pogirai/0-6-4z51080149"
+  },
+  {
+    "channel": "ZEE_TAMIL",
     "showName": "Idhayam",
     "contentId": "0-6-4z5419404",
     "season": 1,
@@ -46,5 +70,29 @@
     "description": "Meena decides to reveal the truth to Cibi but decides to conceal it citing Janakambal's poor health",
     "releaseDate": "2026-12-15T00:00:00",
     "url": "https://www.zee5.com/tv-shows/details/varisu/0-6-4z5778545"
+  },
+  {
+    "channel": "ZEE_TAMIL",
+    "showName": "Vasudha",
+    "contentId": "0-6-4z51080141",
+    "season": 1,
+    "episode": 137,
+    "episodeTitle": "Raghav Overhears Vasudha",
+    "episodePoster": "https://akamaividz2.zee5.com/image/upload/resources/0-1-6z51122780/list/000000087c3e8859ab45b4f7aa387891390c63a2b.jpg",
+    "description": "Raghav overhears Vasudha telling Reeth about the connection between Dev and her nuptial chain.",
+    "releaseDate": "2026-12-15T00:00:00",
+    "url": "https://www.zee5.com/tv-shows/details/vasudha/0-6-4z51080141"
+  },
+  {
+    "channel": "ZEE_TAMIL",
+    "showName": "Vasudha",
+    "contentId": "0-6-4z51080141",
+    "season": 1,
+    "episode": 138,
+    "episodeTitle": "Raghav Stops The Delivery Boy",
+    "episodePoster": "https://akamaividz2.zee5.com/image/upload/resources/0-1-6z51122781/list/000000078bfcc357acc4b4da1bd3b6c62f35439de.jpg",
+    "description": "Raghav stops the delivery boy from giving the divorce papers to Reeth.",
+    "releaseDate": "2026-12-15T00:00:00",
+    "url": "https://www.zee5.com/tv-shows/details/vasudha/0-6-4z51080141"
   }
 ]
