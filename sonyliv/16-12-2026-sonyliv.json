@@ -1,6 +1,22 @@
 [
   {
     "channel": "Sony Vizha",
+    "showName": "Notebook 90s - Kadhal Flashback",
+    "showId": "1790007913",
+    "contentId": "1090559592",
+    "season": 1,
+    "episode": 18,
+    "episodeTitle": "The Last meeting ",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031179/1797423330817327_NOTEBOOK_90S_KADHAL_FLASHBACK_TAMIL_SO1_EP_18_landscape_thumb.jpg",
+    "description": "Gayathri surprises Gautham at the birthday celebration, giving them a chance to reconcile before her departure to Chennai.",
+    "releaseDate": "2026-12-16T14:00:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 1128,
+    "url": "https://www.sonyliv.com/shows/notebook-90s-kadhal-flashback-1790007913",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090559592"
+  },
+  {
+    "channel": "Sony Vizha",
     "showName": "Veera Mahabaratham - Athyayam Ondru",
     "showId": "1790007912",
     "contentId": "1090559596",
