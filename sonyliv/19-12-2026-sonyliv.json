@@ -1,6 +1,22 @@
 [
   {
     "channel": "Sony Vizha",
+    "showName": "CID Tamil",
+    "showId": "1790007918",
+    "contentId": "1090560034",
+    "season": 1,
+    "episode": 16,
+    "episodeTitle": "Not Guilty",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/show_set_cid_ep23_03032025_landscape.jpg",
+    "description": "Following an accident on a quiet road, a young woman seeks help from forensic expert Dr. R.P. Shalunkhe. As CID investigates the incident, new findings begin to reveal what really happened.",
+    "releaseDate": "2026-12-19T16:00:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 3045,
+    "url": "https://www.sonyliv.com/shows/cid-tamil-1790007918",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090560034"
+  },
+  {
+    "channel": "Sony Vizha",
     "showName": "Tamil Idol",
     "showId": "1790007917",
     "contentId": "1090560032",
