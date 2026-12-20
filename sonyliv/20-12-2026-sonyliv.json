@@ -1,6 +1,22 @@
 [
   {
     "channel": "Sony Vizha",
+    "showName": "CID Tamil",
+    "showId": "1790007918",
+    "contentId": "1090560143",
+    "season": 1,
+    "episode": 17,
+    "episodeTitle": "Mechanical Trap",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/show_set_cid_ep18_landscape_thumb.jpg",
+    "description": "A deadly threat puts the CID team in danger, with Daya emerging as the prime suspect. As the investigation unfolds, the team uncovers a web of deception and a mastermind behind the elaborate setup.",
+    "releaseDate": "2026-12-20T16:00:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 3056,
+    "url": "https://www.sonyliv.com/shows/cid-tamil-1790007918",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090560143"
+  },
+  {
+    "channel": "Sony Vizha",
     "showName": "Tamil Idol",
     "showId": "1790007917",
     "contentId": "1090560141",
