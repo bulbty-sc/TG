@@ -1,6 +1,22 @@
 [
   {
     "channel": "Sony Vizha",
+    "showName": "Celebrity Master Chef - Tamil",
+    "showId": "1790007909",
+    "contentId": "1090560251",
+    "season": 1,
+    "episode": 46,
+    "episodeTitle": "Black Mystery Box Challenge",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031334/1797843595191602_CELEBRITY_MASTERCHEF_TAMIL_S01_EP_46_landscape.jpg",
+    "description": "Celebrity MasterChef introduces the Black Pin challenge, where contestants must create gourmet dishes using mystery black ingredients and impress the judges to avoid elimination.",
+    "releaseDate": "2026-12-21T14:30:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 3946,
+    "url": "https://www.sonyliv.com/shows/celebrity-master-chef-tamil-1790007909/",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090560251"
+  },
+  {
+    "channel": "Sony Vizha",
     "showName": "Notebook 90s - Kadhal Flashback",
     "showId": "1790007913",
     "contentId": "1090560257",
