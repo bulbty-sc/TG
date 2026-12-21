@@ -26,7 +26,7 @@
     "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030295/179595084475832_TAMIL_IDOL_S01_EP_12_landscape_thumb.jpg",
     "description": "A.R. Rahman visits the Tamil Idol stage as contestants perform his iconic songs. From heartfelt praise and valuable guidance to surprise moments and a special performance, the episode ends with an emotional elimination.",
     "releaseDate": "2026-11-29T14:30:00Z",
-    "dateSource": "detail.metadata.originalAirDate",
+    "dateSource": "bundle.metadata.originalAirDate",
     "duration": 4219,
     "url": "https://www.sonyliv.com/shows/tamil-idol-1790007917",
     "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090556628"

@@ -26,7 +26,7 @@
     "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029667/1795347212343781_TAMIL_IDOL_S01_EP_10_tv_Bg.jpg",
     "description": "Contestants celebrate legendary composer Deva’s timeless legacy through vibrant performances, nostalgic tributes and cherished memories.",
     "releaseDate": "2026-11-22T14:30:00Z",
-    "dateSource": "detail.metadata.originalAirDate",
+    "dateSource": "bundle.metadata.originalAirDate",
     "duration": 4484,
     "url": "https://www.sonyliv.com/shows/tamil-idol-1790007917",
     "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090555443"
