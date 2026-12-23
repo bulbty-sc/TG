@@ -42,7 +42,7 @@
     "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000028103/179364313653319_Hastinapur_Ke_Veer_Ep133_landscape_thumb.jpg",
     "description": "After facing misunderstandings and making difficult sacrifices, the Pandavas put aside their differences and rebuild their bond. United once again, they prepare to take on the formidable Chakravyuh challenge.",
     "releaseDate": "2026-12-22T12:30:00Z",
-    "dateSource": "bundle.metadata.originalAirDate",
+    "dateSource": "detail.metadata.originalAirDate",
     "duration": 1286,
     "url": "https://www.sonyliv.com/shows/veera-mahabaratham-athyayam-ondru-1790007912",
     "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090560439"
