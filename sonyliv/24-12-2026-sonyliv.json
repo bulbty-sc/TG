@@ -1,6 +1,22 @@
 [
   {
     "channel": "Sony Vizha",
+    "showName": "Notebook 90s - Kadhal Flashback",
+    "showId": "1790007913",
+    "contentId": "1090560647",
+    "season": 1,
+    "episode": 24,
+    "episodeTitle": "The Drama Of Love",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031442/1798116577275316_NOTEBOOK_90S_KADHAL_FLASHBACK_TAMIL_SO1_EP_24_landscape_thumb.jpg",
+    "description": "Gayathri and Gautham are selected as Kannagi and Kovalan for the school’s Silappathikaram play. As Gautham brings the classic love verse to life, he uses its meaning to express his feelings through a special keychain.",
+    "releaseDate": "2026-12-24T14:00:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 1128,
+    "url": "https://www.sonyliv.com/shows/notebook-90s-kadhal-flashback-1790007913",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090560647"
+  },
+  {
+    "channel": "Sony Vizha",
     "showName": "Veera Mahabaratham - Athyayam Ondru",
     "showId": "1790007912",
     "contentId": "1090560643",
