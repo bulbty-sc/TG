@@ -25,6 +25,18 @@
   },
   {
     "channel": "SUN_TV",
+    "showName": "Iru Malargal",
+    "contentId": "241976",
+    "season": 1,
+    "episode": 288,
+    "episodeTitle": "E288 - Dec 25, 2026",
+    "episodePoster": "https://sund-images.sunnxt.com/287756/1920x1080_IruMalargalDec252026_287756_37980b43-b257-4b5f-851f-7a46d3345c97.jpg",
+    "description": "When secrets, societal pressure, and an unexpected wedding come between three childhood friends—Aadhi, Magizhini, and Madhiyazhagi—tradition and emotions clash, turning their lives upside down and testing every bond they hold dear.",
+    "releaseDate": "2026-12-25T14:30:00.000Z",
+    "url": "https://www.sunnxt.com/suntv-tamil-serial-iru-malargal/detail/241976"
+  },
+  {
+    "channel": "SUN_TV",
     "showName": "Kurinji",
     "contentId": "276948",
     "season": 1,
@@ -34,6 +46,18 @@
     "description": "Akila sacrifices everything for her siblings until a betrayal forces her into an unexpected marriage, where she confronts Jaya, her husband Thamizh's manipulative sister-in-law. Can Akila's unwavering love protect her siblings and save her marriage?",
     "releaseDate": "2026-12-25T13:00:00.000Z",
     "url": "https://www.sunnxt.com/suntv-tamil-serial-kurinji/detail/276948"
+  },
+  {
+    "channel": "SUN_TV",
+    "showName": "Lakshmi Tamil",
+    "contentId": "186424",
+    "season": 1,
+    "episode": 830,
+    "episodeTitle": "E830 - Dec 25, 2026",
+    "episodePoster": "https://sund-images.sunnxt.com/287757/1920x1080_LakshmiDec252026_287757_ae8568ad-3151-48dc-98fd-d46fc0375e6d.jpg",
+    "description": "Maha, her family’s financial backbone, marries Selvam, on condition that she will continue to support her family financially even after marriage. Post which they confront challenges that put the family’s peace and happiness to test.",
+    "releaseDate": "2026-12-25T15:00:00.000Z",
+    "url": "https://www.sunnxt.com/suntv-tamil-serial-lakshmi/detail/186424"
   },
   {
     "channel": "SUN_TV",
@@ -70,5 +94,17 @@
     "description": "Born into a humble & rustic background troubled by familial & financial concerns, Anandhi takes it upon herself to leave home & fearlessly pursue a better life for her family. Watch her bravely face the odds of life with unwavering spirit. Be the first to watch your favourite serial, Singapenne – early access only on Sun NXT.",
     "releaseDate": "2026-12-25T21:30:00.000Z",
     "url": "https://www.sunnxt.com/suntv-tamil-serial-singappenne/detail/175178"
+  },
+  {
+    "channel": "SUN_TV",
+    "showName": "Siragugal",
+    "contentId": "256262",
+    "season": 1,
+    "episode": 133,
+    "episodeTitle": "E133 - Dec 25, 2026",
+    "episodePoster": "https://sund-images.sunnxt.com/287755/1920x1080_SiragugalDec252026_287755_da3e9d12-b84c-4e92-b1ad-7b51cdbbfc1c.jpg",
+    "description": "After losing everything to her family's greed and betrayal, Parvathi finds a new home with Dharmadurai's family. As she heals a divided household scarred by feuds, fate draws the two closer in a moving tale of love and redemption.",
+    "releaseDate": "2026-12-25T14:00:00.000Z",
+    "url": "https://www.sunnxt.com/suntv-tamil-serial-siragugal/detail/256262"
   }
 ]
