@@ -1,6 +1,21 @@
 [
   {
     "channel": "STAR_VIJAY",
+    "title": "Ayyanar Thunai",
+    "showId": "1271388570",
+    "contentId": "1641045893",
+    "season": 1,
+    "episode": 611,
+    "episodeTitle": "Chozhan's Photo Panic",
+    "episodePoster": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/5600/1798244425600-h",
+    "description": "Pallavan helps Chandayatha and Cheran shop for everyone while Shankar visits Nila and Manohar, sparking Chozhan's panic. Chozhan ignores his boss and rushes to Thiruvanamalai.",
+    "airDate": "26 Dec 2026",
+    "duration": "19m",
+    "url": "https://www.hotstar.com/in/shows/ayyanar-thunai/1271388570",
+    "episodeUrl": "https://www.hotstar.com/in/shows/ayyanar-thunai/1271388570/chozhans-photo-panic/1641045893/watch?ulp_id=1271388570"
+  },
+  {
+    "channel": "STAR_VIJAY",
     "title": "Kadhal Kadhal Kadhal",
     "showId": "1271660314",
     "contentId": "1641045902",
@@ -16,6 +31,21 @@
   },
   {
     "channel": "STAR_VIJAY",
+    "title": "Kanmani Anbudan",
+    "showId": "1271328975",
+    "contentId": "1641045919",
+    "season": 1,
+    "episode": 693,
+    "episodeTitle": "Kanmani Exposes Vennila's Crime",
+    "episodePoster": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2064/1798241482064-h",
+    "description": "As Rajeshwari mortgages the house for Vennila, Kanmani exposes her misdeeds with evidence. She then brings Vigneshwaran's family as witnesses to prove Vennila's crimes.",
+    "airDate": "26 Dec 2026",
+    "duration": "20m",
+    "url": "https://www.hotstar.com/in/shows/kanmani-anbudan/1271328975",
+    "episodeUrl": "https://www.hotstar.com/in/shows/kanmani-anbudan/1271328975/kanmani-exposes-vennilas-crime/1641045919/watch?ulp_id=1271328975"
+  },
+  {
+    "channel": "STAR_VIJAY",
     "title": "Siragadikka Aasai",
     "showId": "1260129356",
     "contentId": "1641045903",
@@ -28,5 +58,35 @@
     "duration": "20m",
     "url": "https://www.hotstar.com/in/shows/siragadikka-aasai/1260129356",
     "episodeUrl": "https://www.hotstar.com/in/shows/siragadikka-aasai/1260129356/vijaya-unmasks-the-trios-mission/1641045903/watch?ulp_id=1260129356"
+  },
+  {
+    "channel": "STAR_VIJAY",
+    "title": "Suttum Vizhi Sudare",
+    "showId": "1271518434",
+    "contentId": "1641045905",
+    "season": 1,
+    "episode": 298,
+    "episodeTitle": "Vetri Faces His Past",
+    "episodePoster": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/2127/1798244412127-h",
+    "description": "Vetri breaks down to Abinaya after learning his true parentage. He tears up watching Purnima and his father care for Prabhakaran during family games.",
+    "airDate": "26 Dec 2026",
+    "duration": "20m",
+    "url": "https://www.hotstar.com/in/shows/suttum-vizhi-sudare/1271518434",
+    "episodeUrl": "https://www.hotstar.com/in/shows/suttum-vizhi-sudare/1271518434/vetri-faces-his-past/1641045905/watch?ulp_id=1271518434"
+  },
+  {
+    "channel": "STAR_VIJAY",
+    "title": "Thendrale Mella Pesu",
+    "showId": "1271423778",
+    "contentId": "1641045876",
+    "season": 1,
+    "episode": 461,
+    "episodeTitle": "Paraman's Promise to Kumaresan",
+    "episodePoster": "https://img1.hotstarext.com/image/upload/f_auto/sources/r1/cms/prod/4048/1798244434048-h",
+    "description": "Paraman vows to Kumaresan and Ganthimathi to catch Ashok's real killer. Later, Kalamma dreams of her arrest, while Ilamathi backs Paraman.",
+    "airDate": "26 Dec 2026",
+    "duration": "19m",
+    "url": "https://www.hotstar.com/in/shows/thendrale-mella-pesu/1271423778",
+    "episodeUrl": "https://www.hotstar.com/in/shows/thendrale-mella-pesu/1271423778/paramans-promise-to-kumaresan/1641045876/watch?ulp_id=1271423778"
   }
 ]
