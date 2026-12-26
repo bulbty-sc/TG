@@ -1,6 +1,22 @@
 [
   {
     "channel": "Sony Vizha",
+    "showName": "CID Tamil",
+    "showId": "1790007918",
+    "contentId": "1090560747",
+    "season": 1,
+    "episode": 18,
+    "episodeTitle": "The Talking Skeleton",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000000538/1742459017144590_show_set_cid_ep28_200032025_landscape.jpg",
+    "description": "CID investigates a restaurant staff member's death and uncovers hidden remains in a statue. As more victims emerge, they follow clues leading to a smuggling operation. How will CID get to the bottom of the case?",
+    "releaseDate": "2026-12-26T16:00:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 2712,
+    "url": "https://www.sonyliv.com/shows/cid-tamil-1790007918",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090560747"
+  },
+  {
+    "channel": "Sony Vizha",
     "showName": "Tamil Idol",
     "showId": "1790007917",
     "contentId": "1090560768",
