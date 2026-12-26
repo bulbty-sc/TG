@@ -13,6 +13,18 @@
   },
   {
     "channel": "ZEE_TAMIL",
+    "showName": "Enna Solla Pogirai",
+    "contentId": "0-6-4z51080149",
+    "season": 1,
+    "episode": 153,
+    "episodeTitle": "Enna Solla Pogirai - December 26, 2026",
+    "episodePoster": "https://akamaividz2.zee5.com/image/upload/resources/0-1-6z51126137/list/000000073e5ff2dba0ed9440387fa6adfe307aec3.jpg",
+    "description": "Indra's death shatters Ahalya's dreams, until destiny brings Gowtham into her life.",
+    "releaseDate": "2026-12-26T00:00:00",
+    "url": "https://www.zee5.com/tv-shows/details/enna-solla-pogirai/0-6-4z51080149"
+  },
+  {
+    "channel": "ZEE_TAMIL",
     "showName": "Idhayam",
     "contentId": "0-6-4z5419404",
     "season": 1,
@@ -58,5 +70,29 @@
     "description": "Meena gets angry with Amudha and Ganeshan for making Tamil work.",
     "releaseDate": "2026-12-26T00:00:00",
     "url": "https://www.zee5.com/tv-shows/details/varisu/0-6-4z5778545"
+  },
+  {
+    "channel": "ZEE_TAMIL",
+    "showName": "Vasudha",
+    "contentId": "0-6-4z51080141",
+    "season": 1,
+    "episode": 155,
+    "episodeTitle": "Vasudha - December 26, 2026",
+    "episodePoster": "https://akamaividz2.zee5.com/image/upload/resources/0-1-6z51124652/list/000000170c7cc12d87e5b444f8ba5768bdd5f1016.jpg",
+    "description": "Vasudha enters Chandrika's household, to win her trust and acceptance. Will Vasudha be accepted?",
+    "releaseDate": "2026-12-26T00:00:00",
+    "url": "https://www.zee5.com/tv-shows/details/vasudha/0-6-4z51080141"
+  },
+  {
+    "channel": "ZEE_TAMIL",
+    "showName": "Vasudha",
+    "contentId": "0-6-4z51080141",
+    "season": 1,
+    "episode": 156,
+    "episodeTitle": "Vasudha - December 26, 2026",
+    "episodePoster": "https://akamaividz2.zee5.com/image/upload/resources/0-1-6z51124649/list/000000161ec2840b4ddd14214aa047887c03581f9.jpg",
+    "description": "Vasudha enters Chandrika's household, to win her trust and acceptance. Will Vasudha be accepted?",
+    "releaseDate": "2026-12-26T00:00:00",
+    "url": "https://www.zee5.com/tv-shows/details/vasudha/0-6-4z51080141"
   }
 ]
