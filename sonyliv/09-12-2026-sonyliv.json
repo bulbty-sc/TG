@@ -58,7 +58,7 @@
     "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000026305/1791966871286576_Hastinapur_Ke_Veer_Ep_116_SONY_landscape_thumbnail.jpeg",
     "description": "Driven from their village, Radheya sets out for Hastinapur. As destiny draws him closer to Arjun, a legendary rivalry begins to take shape.",
     "releaseDate": "2026-12-09T13:30:00Z",
-    "dateSource": "bundle.metadata.originalAirDate",
+    "dateSource": "detail.metadata.originalAirDate",
     "duration": 1286,
     "url": "https://www.sonyliv.com/shows/veera-mahabaratham-athyayam-ondru-1790007912",
     "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090558601"
