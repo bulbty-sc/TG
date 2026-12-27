@@ -1,6 +1,22 @@
 [
   {
     "channel": "Sony Vizha",
+    "showName": "CID Tamil",
+    "showId": "1790007918",
+    "contentId": "1090560773",
+    "season": 1,
+    "episode": 19,
+    "episodeTitle": "Men's Premier League",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031520/1798363259424767_CID_TAMIL_DUB_S01_EP_19_landscape_thumb.jpg",
+    "description": "A biker throws a duffel bag at the CID team's car, raising bomb suspicions.The investigation leads them to a cricket match-fixing syndicate involving cash, threats and corruption.",
+    "releaseDate": "2026-12-27T16:00:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 2771,
+    "url": "https://www.sonyliv.com/shows/cid-tamil-1790007918",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090560773"
+  },
+  {
+    "channel": "Sony Vizha",
     "showName": "Tamil Idol",
     "showId": "1790007917",
     "contentId": "1090560769",
