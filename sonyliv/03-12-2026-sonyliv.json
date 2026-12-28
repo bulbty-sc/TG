@@ -42,7 +42,7 @@
     "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000025739/1791010887767191_Hastinapur-Ke-Veer-Ep-107_landscape_thumb.jpg",
     "description": "Panic spreads through the village when a disastrous incident puts the community's food reserves at risk. Will Radheya uncover who is behind the fire?",
     "releaseDate": "2026-12-03T13:00:00Z",
-    "dateSource": "detail.metadata.originalAirDate",
+    "dateSource": "bundle.metadata.originalAirDate",
     "duration": 1294,
     "url": "https://www.sonyliv.com/shows/veera-mahabaratham-athyayam-ondru-1790007912",
     "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090557951"
