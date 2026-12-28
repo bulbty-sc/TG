@@ -1,15 +1,39 @@
 [
   {
     "channel": "SUN_TV",
+    "showName": "Abirami",
+    "contentId": "276949",
+    "season": 1,
+    "episode": 77,
+    "episodeTitle": "E77 - Dec 28, 2026",
+    "episodePoster": "https://sund-images.sunnxt.com/288159/1920x1080_AbiramiDec282026_288159_5eeee203-1fae-4b64-a420-9a465e6c77b6.jpg",
+    "description": "Bound by chores, conflicts and criticism, Abirami, a devoted wife and mother, loses herself while keeping her family together. When life pushes her to the brink, she finds strength in her daughter and the will to reclaim her identity and dreams.",
+    "releaseDate": "2026-12-28T13:30:00.000Z",
+    "url": "https://www.sunnxt.com/suntv-tamil-serial-abirami/detail/276949"
+  },
+  {
+    "channel": "SUN_TV",
     "showName": "Ethir Neechal Thodargirathu",
     "contentId": "209584",
     "season": 1,
     "episode": 722,
     "episodeTitle": "E722 - Dec 28, 2026",
-    "episodePoster": "https://sund-images.sunnxt.com/288169/1920x1080_EthirNeechalThodargirathuDec282026_288169_1a9e7d90-844d-4ed7-9784-a03d98951c1e.jpg",
+    "episodePoster": "https://sund-images.sunnxt.com/288169/1920x1080_EthirNeechalThodargirathuDec282026_288169_62e1ad49-c5eb-4a35-b242-72b5d701c095.jpg",
     "description": "The Ethir Neechal family continues where it left off. Janani & her co-sisters are breaking down barriers to carve out their space in an exciting & empowering journey as they strive to earn their family's understanding and protect relationships. Be the first to watch your favourite serial, Ethirneechal Thodargirathu – early access only on Sun NXT.",
     "releaseDate": "2026-12-28T22:00:00.000Z",
     "url": "https://www.sunnxt.com/suntv-tamil-serial-ethir-neechal-thodargirathu/detail/209584"
+  },
+  {
+    "channel": "SUN_TV",
+    "showName": "Kurinji",
+    "contentId": "276948",
+    "season": 1,
+    "episode": 77,
+    "episodeTitle": "E77 - Dec 28, 2026",
+    "episodePoster": "https://sund-images.sunnxt.com/288158/1920x1080_KurinjiDec282026_288158_2ebb933e-78b0-4af2-b57c-348bbd2f4a61.jpg",
+    "description": "Akila sacrifices everything for her siblings until a betrayal forces her into an unexpected marriage, where she confronts Jaya, her husband Thamizh's manipulative sister-in-law. Can Akila's unwavering love protect her siblings and save her marriage?",
+    "releaseDate": "2026-12-28T13:00:00.000Z",
+    "url": "https://www.sunnxt.com/suntv-tamil-serial-kurinji/detail/276948"
   },
   {
     "channel": "SUN_TV",
@@ -18,7 +42,7 @@
     "season": 1,
     "episode": 962,
     "episodeTitle": "E962 - Dec 28, 2026",
-    "episodePoster": "https://sund-images.sunnxt.com/288170/1920x1080_MalliTamilDec282026_288170_21e199fb-178f-4fd9-8990-6d1e76f4aa93.jpg",
+    "episodePoster": "https://sund-images.sunnxt.com/288170/1920x1080_MalliTamilDec282026_288170_03cbc960-98cf-4f64-bcef-37f654cdf93f.jpg",
     "description": "Things take a momentous shift when a bold & loving village girl, Malli, crosses paths with a doting father and his 6-year-old daughter who yearns for a mother's love. Join the family's journey through the nuances of love, affection & parenthood. Malli – early access only on Sun NXT.",
     "releaseDate": "2026-12-28T22:30:00.000Z",
     "url": "https://www.sunnxt.com/suntv-tamil-serial-malli/detail/190040"
@@ -30,10 +54,22 @@
     "season": 1,
     "episode": 788,
     "episodeTitle": "E788 - Dec 28, 2026",
-    "episodePoster": "https://sund-images.sunnxt.com/288166/1920x1080_MarumagalDec282026_288166_5788a554-bf08-4463-bd39-8a5631d0bc32.jpg",
+    "episodePoster": "https://sund-images.sunnxt.com/288166/1920x1080_MarumagalDec282026_288166_64a5ef39-ed92-4b8d-a4a5-4f0af699de9d.jpg",
     "description": "Aathirai's unyielding passion for helping others constantly lands her in trouble, while Prabhu's self-serving actions show disregard for his own family's well-being. Follow their tumultuous journeys as fate brings them together in marriage.",
     "releaseDate": "2026-12-28T20:00:00.000Z",
     "url": "https://www.sunnxt.com/suntv-tamil-serial-marumagal/detail/193259"
+  },
+  {
+    "channel": "SUN_TV",
+    "showName": "Poongodi",
+    "contentId": "213252",
+    "season": 1,
+    "episode": 573,
+    "episodeTitle": "E573 - Dec 28, 2026",
+    "episodePoster": "https://sund-images.sunnxt.com/288156/1920x1080_PoongodiDec282026_288156_4f8d910c-aa10-4f99-a3bf-dc232fcd1011.jpg",
+    "description": "Poongodi rises above her father's male chauvinism, intent on proving herself & pursuing a college education. Her path crosses with Saravanan, a naïve young man who blindly trusts his manipulative stepmother. Uncover the fate of the two kindred souls.",
+    "releaseDate": "2026-12-28T12:00:00.000Z",
+    "url": "https://www.sunnxt.com/suntv-tamil-serial-poongodi/detail/213252"
   },
   {
     "channel": "SUN_TV",
@@ -42,9 +78,21 @@
     "season": 1,
     "episode": 1037,
     "episodeTitle": "E1037 - Dec 28, 2026",
-    "episodePoster": "https://sund-images.sunnxt.com/288168/1920x1080_SingappenneDec282026_288168_4fcb0a68-1c66-4740-bc56-a2592f3637e7.jpg",
+    "episodePoster": "https://sund-images.sunnxt.com/288168/1920x1080_SingappenneDec282026_288168_cf5ad064-370a-4ca2-8d73-fc7eddbafd35.jpg",
     "description": "Born into a humble & rustic background troubled by familial & financial concerns, Anandhi takes it upon herself to leave home & fearlessly pursue a better life for her family. Watch her bravely face the odds of life with unwavering spirit. Be the first to watch your favourite serial, Singapenne – early access only on Sun NXT.",
     "releaseDate": "2026-12-28T21:30:00.000Z",
     "url": "https://www.sunnxt.com/suntv-tamil-serial-singappenne/detail/175178"
+  },
+  {
+    "channel": "SUN_TV",
+    "showName": "Thulasi",
+    "contentId": "250767",
+    "season": 1,
+    "episode": 194,
+    "episodeTitle": "E194 - Dec 28, 2026",
+    "episodePoster": "https://sund-images.sunnxt.com/288157/1920x1080_ThulasiDec282026_288157_e9b9d45e-516f-4711-8630-d8ce89c4f512.jpg",
+    "description": "A powerful tale of two sisters, Thulasi and Thendral, whose bond is tested by betrayal, greed, and dark intentions. United by courage and love, they rise strong to expose the truth in their battle against injustice.",
+    "releaseDate": "2026-12-28T12:30:00.000Z",
+    "url": "https://www.sunnxt.com/suntv-tamil-serial-thulasi/detail/250767"
   }
 ]
