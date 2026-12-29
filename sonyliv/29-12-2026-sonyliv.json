@@ -1,6 +1,22 @@
 [
   {
     "channel": "Sony Vizha",
+    "showName": "Celebrity Master Chef - Tamil",
+    "showId": "1790007909",
+    "contentId": "1090561015",
+    "season": 1,
+    "episode": 52,
+    "episodeTitle": "Main Challenge – Four Elements Challenge",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031572/1798528411382293_CELEBRITY_MASTERCHEF_TAMIL_S01_EP_52_landscape.png",
+    "description": "Fire, Water, Air or Earth! The contestants face an exciting Mystery Box challenge where they must transform their assigned element into a unique cooking technique. With only 90 minutes to create a MasterChef-worthy dish, who will showcase exceptional creativity and culinary skills?",
+    "releaseDate": "2026-12-29T14:30:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 3597,
+    "url": "https://www.sonyliv.com/shows/celebrity-master-chef-tamil-1790007909/",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090561015"
+  },
+  {
+    "channel": "Sony Vizha",
     "showName": "Notebook 90s - Kadhal Flashback",
     "showId": "1790007913",
     "contentId": "1090561064",
