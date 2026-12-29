@@ -13,6 +13,18 @@
   },
   {
     "channel": "SUN_TV",
+    "showName": "Annam",
+    "contentId": "207732",
+    "season": 1,
+    "episode": 641,
+    "episodeTitle": "E641 - Dec 29, 2026",
+    "episodePoster": "https://sund-images.sunnxt.com/288187/1920x1080_AnnamDec292026_288187_d42493a7-3342-451e-8819-37b2a4a089ef.jpg",
+    "description": "Exuding warmth & courage, self-reliant Annam, living with an estranged father and a cruel stepmother, longs for a loving bond to escape her home. Will she find the love she seeks?",
+    "releaseDate": "2026-12-29T18:30:00.000Z",
+    "url": "https://www.sunnxt.com/suntv-tamil-serial-annam/detail/207732"
+  },
+  {
+    "channel": "SUN_TV",
     "showName": "Ethir Neechal Thodargirathu",
     "contentId": "209584",
     "season": 1,
