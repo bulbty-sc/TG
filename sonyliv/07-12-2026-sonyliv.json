@@ -42,7 +42,7 @@
     "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000026003/1791444424124486_Hastinapur-Ke-Veer-Ep-111_landscape.jpg",
     "description": "Radheya aims to win the competition and restore his father's honour, while Prasen schemes to lead him astray and stop his victory.",
     "releaseDate": "2026-12-07T13:00:00Z",
-    "dateSource": "detail.metadata.originalAirDate",
+    "dateSource": "bundle.metadata.originalAirDate",
     "duration": 1304,
     "url": "https://www.sonyliv.com/shows/veera-mahabaratham-athyayam-ondru-1790007912",
     "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090558443"
