@@ -13,6 +13,18 @@
   },
   {
     "channel": "SUN_TV",
+    "showName": "Kurinji",
+    "contentId": "276948",
+    "season": 1,
+    "episode": 79,
+    "episodeTitle": "E79 - Dec 30, 2026",
+    "episodePoster": "https://sund-images.sunnxt.com/288204/1920x1080_KurinjiDec302026_288204_59ae470a-0857-4448-a2c0-d79a5a1a8ccd.jpg",
+    "description": "Akila sacrifices everything for her siblings until a betrayal forces her into an unexpected marriage, where she confronts Jaya, her husband Thamizh's manipulative sister-in-law. Can Akila's unwavering love protect her siblings and save her marriage?",
+    "releaseDate": "2026-12-30T13:00:00.000Z",
+    "url": "https://www.sunnxt.com/suntv-tamil-serial-kurinji/detail/276948"
+  },
+  {
+    "channel": "SUN_TV",
     "showName": "Malli Tamil",
     "contentId": "190040",
     "season": 1,
@@ -37,6 +49,18 @@
   },
   {
     "channel": "SUN_TV",
+    "showName": "Poongodi",
+    "contentId": "213252",
+    "season": 1,
+    "episode": 575,
+    "episodeTitle": "E575 - Dec 30, 2026",
+    "episodePoster": "https://sund-images.sunnxt.com/288202/1920x1080_PoongodiDec302026_288202_f8fc8a6c-1f1a-4821-8e49-ec871e432bbf.jpg",
+    "description": "Poongodi rises above her father's male chauvinism, intent on proving herself & pursuing a college education. Her path crosses with Saravanan, a naïve young man who blindly trusts his manipulative stepmother. Uncover the fate of the two kindred souls.",
+    "releaseDate": "2026-12-30T12:00:00.000Z",
+    "url": "https://www.sunnxt.com/suntv-tamil-serial-poongodi/detail/213252"
+  },
+  {
+    "channel": "SUN_TV",
     "showName": "Singappenne",
     "contentId": "175178",
     "season": 1,
@@ -46,5 +70,17 @@
     "description": "Born into a humble & rustic background troubled by familial & financial concerns, Anandhi takes it upon herself to leave home & fearlessly pursue a better life for her family. Watch her bravely face the odds of life with unwavering spirit. Be the first to watch your favourite serial, Singapenne – early access only on Sun NXT.",
     "releaseDate": "2026-12-30T21:30:00.000Z",
     "url": "https://www.sunnxt.com/suntv-tamil-serial-singappenne/detail/175178"
+  },
+  {
+    "channel": "SUN_TV",
+    "showName": "Thulasi",
+    "contentId": "250767",
+    "season": 1,
+    "episode": 196,
+    "episodeTitle": "E196 - Dec 30, 2026",
+    "episodePoster": "https://sund-images.sunnxt.com/288203/1920x1080_ThulasiDec302026_288203_bac1822c-26c6-4a24-a117-de6e2587ba49.jpg",
+    "description": "A powerful tale of two sisters, Thulasi and Thendral, whose bond is tested by betrayal, greed, and dark intentions. United by courage and love, they rise strong to expose the truth in their battle against injustice.",
+    "releaseDate": "2026-12-30T12:30:00.000Z",
+    "url": "https://www.sunnxt.com/suntv-tamil-serial-thulasi/detail/250767"
   }
 ]
