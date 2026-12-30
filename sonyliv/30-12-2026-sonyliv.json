@@ -1,6 +1,22 @@
 [
   {
     "channel": "Sony Vizha",
+    "showName": "Celebrity Master Chef - Tamil",
+    "showId": "1790007909",
+    "contentId": "1090561134",
+    "season": 1,
+    "episode": 53,
+    "episodeTitle": "MasterClass 2",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031605/179861488403624_CELEBRITY_MASTERCHEF_TAMIL_S01_EP_53_landscape.png",
+    "description": "Chef Cheruba Nelson shares her pastry expertise as Deepak and Shiyara showcase their dishes. Vijay tests contestants with an ingredient memory challenge.",
+    "releaseDate": "2026-12-30T14:30:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 4059,
+    "url": "https://www.sonyliv.com/shows/celebrity-master-chef-tamil-1790007909/",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090561134"
+  },
+  {
+    "channel": "Sony Vizha",
     "showName": "Notebook 90s - Kadhal Flashback",
     "showId": "1790007913",
     "contentId": "1090561138",
