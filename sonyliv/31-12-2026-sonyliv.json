@@ -1,6 +1,22 @@
 [
   {
     "channel": "Sony Vizha",
+    "showName": "Celebrity Master Chef - Tamil",
+    "showId": "1790007909",
+    "contentId": "1090561205",
+    "season": 1,
+    "episode": 54,
+    "episodeTitle": "MasterClass 3",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031649/179870602742294_CELEBRITY_MASTERCHEF_TAMIL_S01_EP_54_landscape_thumb.jpg",
+    "description": "Chef Cheruba shares cooking tips as Abi and Dheena prepare regional favourites. Vijay adds a fun twist with the Chopstick Challenge!",
+    "releaseDate": "2026-12-31T14:30:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 3796,
+    "url": "https://www.sonyliv.com/shows/celebrity-master-chef-tamil-1790007909/",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090561205"
+  },
+  {
+    "channel": "Sony Vizha",
     "showName": "Notebook 90s - Kadhal Flashback",
     "showId": "1790007913",
     "contentId": "1090561209",
