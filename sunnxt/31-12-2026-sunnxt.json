@@ -13,6 +13,30 @@
   },
   {
     "channel": "SUN_TV",
+    "showName": "Annam",
+    "contentId": "207732",
+    "season": 1,
+    "episode": 643,
+    "episodeTitle": "E643 - Dec 31, 2026",
+    "episodePoster": "https://sund-images.sunnxt.com/288233/1920x1080_AnnamDec312026_288233_5d257115-b3b7-4231-908e-f452364fbe17.jpg",
+    "description": "Exuding warmth & courage, self-reliant Annam, living with an estranged father and a cruel stepmother, longs for a loving bond to escape her home. Will she find the love she seeks?",
+    "releaseDate": "2026-12-31T18:30:00.000Z",
+    "url": "https://www.sunnxt.com/suntv-tamil-serial-annam/detail/207732"
+  },
+  {
+    "channel": "SUN_TV",
+    "showName": "Bhairavi",
+    "contentId": "280953",
+    "season": 1,
+    "episode": 58,
+    "episodeTitle": "E58 - Dec 31, 2026",
+    "episodePoster": "https://sund-images.sunnxt.com/288234/1920x1080_BhairaviDec312026_288234_46b95db6-8515-4804-bbde-a1e7371b0745.jpg",
+    "description": "Starting afresh after losing her family in an accident, Bhairavi faces hostility at her new home and workplace. With Kathir's support and Varun's affection complicating her life, she strives to uncover the conspiracy behind her family's death.",
+    "releaseDate": "2026-12-31T19:30:00.000Z",
+    "url": "https://www.sunnxt.com/suntv-tamil-serial-bhairavi/detail/280953"
+  },
+  {
+    "channel": "SUN_TV",
     "showName": "Ethir Neechal Thodargirathu",
     "contentId": "209584",
     "season": 1,
