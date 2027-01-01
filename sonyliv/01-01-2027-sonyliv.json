@@ -1,6 +1,22 @@
 [
   {
     "channel": "Sony Vizha",
+    "showName": "Celebrity Master Chef - Tamil",
+    "showId": "1790007909",
+    "contentId": "1090561298",
+    "season": 1,
+    "episode": 55,
+    "episodeTitle": "A New Year Feast With Superfans",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031685/179880656129574_CELEBRITY_MASTERCHEF_TAMIL_S01_EP_55_landscape_thumb.jpg",
+    "description": "The Top 8 contestants welcome their superfans into the MasterChef kitchen for a special New Year challenge. Divided into four teams, they must work together to prepare a three-course menu featuring vegetarian, non-vegetarian and dessert dishes.",
+    "releaseDate": "2027-01-01T14:30:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 4133,
+    "url": "https://www.sonyliv.com/shows/celebrity-master-chef-tamil-1790007909/",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090561298"
+  },
+  {
+    "channel": "Sony Vizha",
     "showName": "Notebook 90s - Kadhal Flashback",
     "showId": "1790007913",
     "contentId": "1090561304",
