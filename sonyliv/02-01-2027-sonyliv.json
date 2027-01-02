@@ -1,6 +1,22 @@
 [
   {
     "channel": "Sony Vizha",
+    "showName": "CID Tamil",
+    "showId": "1790007918",
+    "contentId": "1090561380",
+    "season": 1,
+    "episode": 20,
+    "episodeTitle": "The Masked Man",
+    "episodePoster": "https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031693/1798825999387424_CID_TAMIL_DUB_S01_EP_20_landscape_thumb.jpg",
+    "description": "A man at a bus stop claims to have witnessed a vision of a girl being murdered and her hair being cut off. When a similar murder takes place, the CID team investigates the mysterious connection.",
+    "releaseDate": "2027-01-02T16:00:00Z",
+    "dateSource": "detail.metadata.originalAirDate",
+    "duration": 2741,
+    "url": "https://www.sonyliv.com/shows/cid-tamil-1790007918",
+    "episodeUrl": "https://www.sonyliv.com/redirect-asset/1090561380"
+  },
+  {
+    "channel": "Sony Vizha",
     "showName": "Tamil Idol",
     "showId": "1790007917",
     "contentId": "1090561376",
