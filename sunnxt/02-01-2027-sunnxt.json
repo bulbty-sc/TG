@@ -13,6 +13,18 @@
   },
   {
     "channel": "SUN_TV",
+    "showName": "Annam",
+    "contentId": "207732",
+    "season": 1,
+    "episode": 645,
+    "episodeTitle": "E645 - Jan 02, 2027",
+    "episodePoster": "https://sund-images.sunnxt.com/288268/1920x1080_AnnamJan022027_288268_d8868652-a447-4bc7-b6d8-f8454c89f3d6.jpg",
+    "description": "Exuding warmth & courage, self-reliant Annam, living with an estranged father and a cruel stepmother, longs for a loving bond to escape her home. Will she find the love she seeks?",
+    "releaseDate": "2027-01-02T18:30:00.000Z",
+    "url": "https://www.sunnxt.com/suntv-tamil-serial-annam/detail/207732"
+  },
+  {
+    "channel": "SUN_TV",
     "showName": "Ethir Neechal Thodargirathu",
     "contentId": "209584",
     "season": 1,
